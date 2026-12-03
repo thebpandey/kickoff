@@ -4,6 +4,8 @@ A Claude Code skill that turns an app idea you have already talked through into 
 
 It is for people who build apps by directing AI agents, not by writing code themselves.
 
+Kickoff is the lighter open-source edition of Project Kickoff. Case study of the full edition: [Project Kickoff on bhaskarpandey.com](https://www.bhaskarpandey.com/work/project-kickoff). Built by [Bhaskar Pandey](https://www.bhaskarpandey.com), AI & Automation Solutions Engineer.
+
 ## What it does
 
 `kickoff` does not interview you from scratch. It reads what you already decided in the conversation, then:
